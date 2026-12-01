@@ -191,6 +191,7 @@ footer{padding-top:35px;padding-bottom:35px}
 @media(hover:hover){.btn,.submit,.card,.step{will-change:transform}}
 @media(prefers-reduced-motion:reduce){.submit svg{transition:none}}
 .pricing-list{margin:0 0 18px}.pricing-list>div{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}.pricing-list dt{font-weight:700;font-size:14px}.pricing-list dd{margin:0;color:var(--muted);font-size:14px;white-space:nowrap}@media(max-width:380px){.pricing-list>div{flex-wrap:wrap;gap:5px}}
+.site-home-float{position:fixed;bottom:20px;right:20px;z-index:1001;display:inline-flex;align-items:center;gap:8px;padding:12px 19px;border:1px solid #9ae6df;border-radius:12px;background:#102b4c;color:#fff!important;font:700 14px/1.4 system-ui,sans-serif;text-decoration:none;box-shadow:0 5px 20px #08142640}.site-home-float:hover{background:#087f7b;color:#fff!important}.site-home-float:focus-visible{outline:3px solid #0e9f9a;outline-offset:3px}footer{padding-bottom:85px!important}@media(max-width:600px){.site-home-float{bottom:14px;right:14px;padding:11px 16px}}
 </style>
 </head>
 <body>
@@ -201,7 +202,7 @@ footer{padding-top:35px;padding-bottom:35px}
 <a class="skip-link" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main navigation">
   <div class="brand"><span class="brandmark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 23V9l7 8 4-5 4 5 7-8v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 25h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="16" cy="7" r="2" fill="#9AE6DF"/></svg></span><span>MICRO SYSTEMS SERVICES<small>BUSINESS TECHNOLOGY SOLUTIONS</small></span></div>
-  <div class="navlinks"><a href="#services">Services</a><a href="#process">How It Works</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
+  <div class="navlinks"><a href="./">Home</a><a href="#services">Services</a><a href="#process">How It Works</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
 </nav>
 <main id="main">
 <header class="hero">
@@ -349,5 +350,6 @@ footer{padding-top:35px;padding-bottom:35px}
   }
 })();
 </script>
+<a class="site-home-float" href="./" aria-label="Return to website homepage"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/></svg>Home</a>
 </body>
 </html>
