@@ -224,6 +224,56 @@ footer{padding-top:35px;padding-bottom:35px}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){#services .card:hover{transform:translateY(-4px);box-shadow:0 20px 42px #102b4c16}.service-detail:hover span{transform:translateX(4px)}.plan-card{transition:transform .2s ease,box-shadow .2s ease}.plan-card:hover{transform:translateY(-3px)}}
 @media(max-width:680px){.faq-grid{grid-template-columns:1fr}.hero .hero-note{margin-top:14px}}
 @media(prefers-reduced-motion:reduce){.tech-network-art,.tech-flow,.tech-node{animation:none!important}.service-detail span,.plan-card{transition:none!important}.plan-card:hover{transform:none!important}}
+
+/* Enterprise interface: original MSS artwork and accessible blue-led design */
+:root{--ink:#102540;--muted:#465b70;--bg:#f4f8fc;--line:#d6e4ef}
+body{background:var(--bg)}
+.top{background:#071b36;padding-block:8px}
+.nav{background:#fff;box-shadow:0 3px 18px #0b2c4d0c;gap:22px}
+.brandmark{background:linear-gradient(145deg,#005eb8,#007f82)}
+.brand small{color:#005b86}.navlinks{align-items:center;gap:clamp(12px,1.8vw,24px)}
+.navlinks a:hover{color:#005eb8}.navlinks .nav-cta{background:#005eb8;color:#fff;padding:10px 16px;border-radius:7px;text-decoration:none;white-space:nowrap}
+.navlinks .nav-cta:hover{background:#004c96;color:#fff}.navlinks .nav-cta:after{display:none}
+.hero{color:#102540;background:radial-gradient(ellipse at 90% 12%,#c9e5fb,transparent 48%),radial-gradient(ellipse at 52% 100%,#e0e3fa,transparent 52%),linear-gradient(120deg,#f5faff,#eaf4fc 60%,#dbeafa);padding-block:clamp(62px,7vw,112px)}
+.hero:before{background-image:linear-gradient(#005eb809 1px,transparent 1px),linear-gradient(90deg,#005eb809 1px,transparent 1px);mask-image:linear-gradient(90deg,transparent,#000 60%);animation:none}
+.hero:after{border-color:#005eb81a;box-shadow:0 0 0 42px #005eb807,0 0 0 84px #005eb805}
+.hero-in{grid-template-columns:minmax(0,1fr) minmax(0,.91fr);gap:clamp(28px,5vw,70px)}
+.hero .eyebrow{background:#e0effb;color:#075385;border-color:#b8d5ea}
+.hero-in>div:first-child:before{background:linear-gradient(90deg,#005eb8,#007f82);box-shadow:none}
+.hero h1{font-size:clamp(39px,5.1vw,68px);line-height:1.06;letter-spacing:-.045em;text-wrap:balance}
+.hero-emphasis{color:#0056a6}.hero p{color:#354e68;font-size:clamp(16px,1.45vw,19px)}
+.hero .hero-note{color:#465b70;font-size:13px}.hero .btn.primary{background:#005eb8;color:#fff;box-shadow:0 8px 22px #005eb824}
+.hero .btn.primary:hover{background:#004b93;color:#fff}.hero .btn.secondary{background:#ffffffb0;border-color:#005eb8;color:#0056a6}.hero .btn.secondary:hover{background:#fff}
+.call{color:#fff;border:1px solid #4273a2;background:radial-gradient(ellipse at 62% 12%,#214d78,transparent 60%),linear-gradient(150deg,#071b36,#102f55 55%,#252b56);box-shadow:0 24px 60px #11365824,inset 0 1px 0 #b4edff44;backdrop-filter:none}
+.call p{color:#e2eef9;font-size:15px}.call .btn.primary{background:#b7e9fb;color:#102540;box-shadow:none}.call .btn.primary:hover{background:#e0f6ff;color:#102540}
+.enterprise-art{display:block;width:100%;height:auto;max-width:540px;margin:0 auto 14px;overflow:visible}
+.enterprise-float{transform-origin:center;animation:enterprise-rise 2.6s ease-in-out 1}
+@keyframes enterprise-rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.enterprise-jump{background:#fff;border-block:1px solid #d6e4ef;box-shadow:0 4px 12px #102b4c08}
+.enterprise-jump-inner{max-width:1240px;margin:auto;display:flex;gap:4px;flex-wrap:wrap;padding:8px clamp(16px,4vw,48px)}
+.enterprise-jump a{font-size:14px;font-weight:700;color:#124c7d;padding:11px 15px;border-radius:6px;text-decoration:underline;text-underline-offset:4px}
+.enterprise-jump a:hover{background:#edf5fc}
+.value-strip{background:#f9fcff;box-shadow:none}
+#services{background:linear-gradient(150deg,#edf5fc,#f7faff 58%,#eef0fa)}
+.solution-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.86fr);gap:26px;align-items:center;margin-top:30px;padding:clamp(22px,3vw,36px);border-radius:20px;border:1px solid #cbddec;background:linear-gradient(130deg,#fff,#e2effb);box-shadow:0 12px 28px #173d6410}
+.solution-kicker{font-size:11px;letter-spacing:1.5px;font-weight:800;color:#005b86}.solution-intro h3{font-size:clamp(22px,2.6vw,31px);line-height:1.2;margin:12px 0}.solution-intro p{color:#465b70;line-height:1.7;margin:0}
+.solution-quick{display:grid;gap:10px}.solution-quick a{background:#fff;display:flex;justify-content:space-between;gap:10px;align-items:center;padding:13px 16px;border:1px solid #cbddec;border-radius:9px;color:#0056a6;font-weight:700;font-size:14px;text-decoration:underline;text-underline-offset:3px}.solution-quick a:hover{background:#edf5fc}
+#services .card{border:1px solid #d4e2ef;border-top:3px solid #005eb8;border-radius:14px;box-shadow:0 8px 22px #193b600d;padding:clamp(22px,2.6vw,30px)}
+#services .card:nth-child(3n+2){border-top-color:#007f82}#services .card:nth-child(3n){border-top-color:#6854aa}
+#services .service-icon{width:58px;height:58px;border-radius:13px;background:linear-gradient(145deg,#d5edff,#eef5ff);color:#0056a6;border-color:#c1dcef;box-shadow:inset 1px 1px 0 #fff,0 6px 13px #005eb816}
+#services .card:nth-child(3n+2) .service-icon{background:linear-gradient(145deg,#d9f1ed,#eef9f7);color:#006b67}
+#services .card:nth-child(3n) .service-icon{background:linear-gradient(145deg,#e8e2fa,#f2f0fb);color:#58418c}
+.service-detail{color:#0056a6}.section:not(.contact) .eyebrow,.step b{color:#005b86}
+#pricing .plan-card{border-radius:14px;border-top-color:#005eb8}
+#pricing .plan-card:nth-child(2){border-top-color:#007f82}#pricing .plan-card:nth-child(3){border-top-color:#6854aa}
+.plan-button{background:#005eb8}.plan-button:hover{background:#004c96}
+.faq-zone{background:linear-gradient(140deg,#edf5fc,#f4f6fc)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #005eb8;outline-offset:4px}
+.hero .call a:focus-visible,.contact a:focus-visible,footer a:focus-visible{outline-color:#a5f3f6}
+@media(max-width:900px){.navlinks{gap:9px 13px}.hero-in{grid-template-columns:minmax(0,1fr) minmax(0,.85fr)}}
+@media(max-width:760px){.hero-in,.solution-intro{grid-template-columns:1fr}.hero h1{font-size:clamp(37px,8vw,54px)}.enterprise-jump-inner{gap:2px;padding:8px 14px}.enterprise-jump a{padding:8px 10px;font-size:13px}.navlinks{max-width:none}.navlinks .nav-cta{padding:7px 10px}.hero{padding-block:50px}}
+@media(max-width:480px){.nav{flex-direction:column;align-items:stretch;gap:12px}.navlinks{justify-content:flex-start}.navlinks a{font-size:12px}.hero .btn{margin-right:3px}.call{padding:20px}.enterprise-jump a{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.enterprise-float{animation:none!important}.hero:before{animation:none!important}}
 </style>
 <script defer src="/analytics-consent.js"></script>
 </head>
@@ -235,20 +285,30 @@ footer{padding-top:35px;padding-bottom:35px}
 <a class="skip-link" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main navigation">
   <div class="brand"><span class="brandmark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 23V9l7 8 4-5 4 5 7-8v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 25h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="16" cy="7" r="2" fill="#9AE6DF"/></svg></span><span>MICRO SYSTEMS SERVICES<small>BUSINESS TECHNOLOGY SOLUTIONS</small></span></div>
-  <div class="navlinks"><a href="./">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#process">How It Works</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
+  <div class="navlinks"><a href="./">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#process">How It Works</a><a href="#pricing">Pricing</a><a href="#faq">FAQs</a><a class="nav-cta" href="#contact">Contact us</a></div>
 </nav>
 <main id="main">
 <header class="hero">
   <div class="hero-in">
     <div>
       <div class="eyebrow">Independent IT &amp; technical support · India</div>
-      <h1>Practical IT support. Clear solutions. Your business in control.</h1>
+      <h1>Technology that works <span class="hero-emphasis">for your business.</span></h1>
       <p>Get help with computer maintenance, software installation, network troubleshooting and remote technical support. We agree the scope, price and delivery arrangements before work begins, so you know what to expect.</p>
       <a class="btn primary" href="#pricing">Explore service plans</a>
       <a class="btn secondary" href="#contact">Discuss your requirements</a><p class="hero-note">One-time packages · Written quotations · No automatic charges from enquiries</p>
     </div>
     <div class="call">
-      <svg class="tech-network-art" viewBox="0 0 360 122" aria-hidden="true" fill="none"><g stroke="#9ae6df" stroke-opacity=".4"><path d="M180 61 55 27M180 61 305 27M180 61 55 95M180 61 305 95" stroke-dasharray="5 7" class="tech-flow"/><ellipse cx="180" cy="61" rx="67" ry="43" stroke-opacity=".15"/><ellipse cx="180" cy="61" rx="83" ry="54" stroke-opacity=".12"/></g><g fill="#123d56" stroke="#9ae6df" stroke-width="1.4"><rect x="27" y="7" width="56" height="40" rx="10"/><rect x="277" y="7" width="56" height="40" rx="10"/><rect x="27" y="75" width="56" height="40" rx="10"/><rect x="277" y="75" width="56" height="40" rx="10"/><rect x="151" y="32" width="58" height="58" rx="16" fill="#12676d"/></g><g stroke="#d7fffb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="43" y="17" width="24" height="15" rx="2"/><path d="M49 37h12m-6-5v5M293 18h24v7h-24zm0 10h24v7h-24zM55 83l10 4v7c0 6-10 11-10 11s-10-5-10-11v-7zM50 94l4 4 6-7M294 91l-5 5 5 5m22-10 5 5-5 5m-8-14-6 18M165 50h30v19h-30zm7 25h16m-8-6v6"/></g><g class="tech-node" fill="#9ae6df"><circle cx="112" cy="43" r="3"/><circle cx="247" cy="43" r="3"/><circle cx="112" cy="79" r="3"/><circle cx="247" cy="79" r="3"/></g></svg>
+      <svg class="enterprise-art" viewBox="0 0 540 300" width="540" height="300" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="mss-platform" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3267aa"/><stop offset="1" stop-color="#102b4c"/></linearGradient><linearGradient id="mss-glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b5edff"/><stop offset=".5" stop-color="#548ff0"/><stop offset="1" stop-color="#3d57aa"/></linearGradient><linearGradient id="mss-edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bafaff"/><stop offset="1" stop-color="#6475ec"/></linearGradient><radialGradient id="mss-halo"><stop stop-color="#47c7ff" stop-opacity=".26"/><stop offset="1" stop-color="#47c7ff" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="270" cy="162" rx="220" ry="130" fill="url(#mss-halo)"/>
+<g stroke="#8bbce8" stroke-opacity=".22"><path d="M28 206 269 70 512 206 270 290Z"/><path d="M82 206 270 101 458 206 270 273Z"/><path d="m136 205 134-75 134 75-134 58z"/><path d="M28 206v10l242 83 242-83v-10"/></g>
+<g class="enterprise-layer"><path d="M140 184 270 112 400 184 270 257Z" fill="#142f56" stroke="#6198cc"/><path d="M140 184v18l130 73v-18Z" fill="#183964"/><path d="m270 257 130-73v18l-130 73z" fill="#0a2446"/><path d="M140 184 270 112 400 184 270 257Z" fill="url(#mss-platform)" stroke="url(#mss-edge)" stroke-width="1.4"/>
+<path d="M176 166 270 113 364 166 270 219Z" fill="#326cae" stroke="#88d7ff" stroke-opacity=".7"/><path d="M176 166v13l94 53v-13Z" fill="#23618b"/><path d="m270 219 94-53v13l-94 53z" fill="#193a72"/></g>
+<g class="enterprise-float"><path d="M211 100 270 67 329 100 270 133Z" fill="url(#mss-glass)" stroke="#b5edff" stroke-width="1.5"/><path d="M211 100v65l59 33v-65Z" fill="#337bb3" stroke="#8ad7ef" stroke-opacity=".7"/><path d="m270 133 59-33v65l-59 33z" fill="#344c9a" stroke="#91b9f6" stroke-opacity=".8"/><path d="m228 115 25 14v35l-25-14z" fill="#163c64" stroke="#94e4fa"/><path d="m281 142 34-19m-34 30 34-19m-34 30 23-13" stroke="#b5edff" stroke-width="2" stroke-linecap="round"/><path d="m245 100 25-14 25 14-25 14z" fill="#d3f6ff" fill-opacity=".65"/></g>
+<g stroke="#91d8fb" stroke-width="1.5" stroke-dasharray="5 6" stroke-linecap="round" opacity=".8"><path d="M208 139 105 90 48 119"/><path d="m330 136 100-48 61 30"/><path d="m180 206-76 42"/><path d="m366 206 76 42"/></g>
+<g class="enterprise-satellite" fill="#143960" stroke="#85c7f5"><rect x="48" y="93" width="83" height="59" rx="12"/><rect x="407" y="93" width="83" height="59" rx="12"/><rect x="72" y="227" width="64" height="44" rx="10"/><rect x="409" y="227" width="64" height="44" rx="10"/></g>
+<g stroke="#dcf6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="69" y="107" width="41" height="26" rx="3"/><path d="M81 139h17m-9-6v6M421 111h55m-55 13h55m-49-9h1m-1 13h1M91 238l13-5 13 5v8c0 8-13 15-13 15s-13-7-13-15zM98 246l5 4 7-8m314 1-6 6 6 6m25-12 6 6-6 6m-10-16-7 20"/></g>
+<g fill="#a5f3f6"><circle cx="105" cy="90" r="3"/><circle cx="430" cy="88" r="3"/><circle cx="180" cy="206" r="3"/><circle cx="366" cy="206" r="3"/></g></svg>
       <small>Independent technical assistance</small>
       <div class="callnum">1-(425)-559-9290</div>
       <p>Tell us what you need help with. We will discuss the available service, scope and quotation before you commit.</p>
@@ -256,6 +316,7 @@ footer{padding-top:35px;padding-bottom:35px}
     </div>
   </div>
 </header>
+<nav class="enterprise-jump" aria-label="Explore this page"><div class="enterprise-jump-inner"><a href="#services">Explore solutions</a><a href="#process">How it works</a><a href="#pricing">Service packages</a><a href="#delivery">Customer policies</a><a href="#faq">FAQs</a></div></nav>
 
 <div class="value-strip" aria-label="Service approach">
   <div class="value-inner">
@@ -269,8 +330,9 @@ footer{padding-top:35px;padding-bottom:35px}
 <section class="section band" id="services">
   <div class="container">
     <div class="eyebrow">Our services</div>
-    <h2>Business IT &amp; Technology Services</h2>
+    <h2>Explore IT solutions for your everyday work</h2>
     <p class="lead">Explore the specific help available for computers, business software and networks. Remote technical support is provided only with your permission and within an agreed scope.</p>
+    <div class="solution-intro"><div><span class="solution-kicker">SERVICE DIRECTORY</span><h3>Find the right assistance for your needs</h3><p>Compare service scopes, preparation and delivery details before requesting a quotation.</p></div><div class="solution-quick"><a href="computer-maintenance.html">Computer maintenance <span aria-hidden="true">→</span></a><a href="software-remote-support.html">Software &amp; remote support <span aria-hidden="true">→</span></a><a href="network-assistance.html">Network assistance <span aria-hidden="true">→</span></a></div></div>
     <div class="grid">
       <div class="card"><div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="2.5" y="16" width="6" height="5" rx="1"/><rect x="15.5" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M5.5 16v-3h13v3"/></svg></div><h3>Network Assistance</h3><p>Help investigating connectivity problems, Wi-Fi and network settings, and printer or device connections within your authorized network.</p><a class="service-detail" href="network-assistance.html">Service details <span aria-hidden="true">→</span></a></div>
       <div class="card"><div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="5"/><path d="m10 12 1.3 1.3L14.5 10"/></svg></div><h3>Systems Maintenance</h3><p>Routine computer maintenance, system updates, driver configuration and agreed software checks. No automatic subscription is included.</p><a class="service-detail" href="computer-maintenance.html">Service details <span aria-hidden="true">→</span></a></div>
