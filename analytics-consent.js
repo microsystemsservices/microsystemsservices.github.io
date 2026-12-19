@@ -49,7 +49,7 @@
   panel.hidden = true;
   panel.setAttribute('role','region');
   panel.setAttribute('aria-labelledby','mss-cookie-heading');
-  panel.innerHTML = '<h2 id="mss-cookie-heading">Analytics cookies</h2><p>With your permission, we use Google Analytics to measure page visits and scrolling. You can accept or reject optional analytics without affecting our services. See our <a href="/privacy.html">Privacy Policy</a>.</p><div class="mss-cookie-actions"><button type="button" data-choice="reject">Reject analytics</button><button type="button" data-choice="accept">Accept analytics</button></div>';
+  panel.innerHTML = '<h2 id="mss-cookie-heading">Analytics cookies</h2><p>With your permission, we use Google Analytics to measure page visits and scrolling. You can accept or reject optional analytics without affecting our services. See our <a href="/privacy">Privacy Policy</a>.</p><div class="mss-cookie-actions"><button type="button" data-choice="reject">Reject analytics</button><button type="button" data-choice="accept">Accept analytics</button></div>';
   document.body.appendChild(panel);
   var settings = document.createElement('button');
   settings.id = 'mss-cookie-settings';

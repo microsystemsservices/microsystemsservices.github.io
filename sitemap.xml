@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://microsystems.services/</loc></url>
-  <url><loc>https://microsystems.services/privacy.html</loc></url>
-  <url><loc>https://microsystems.services/terms.html</loc></url>
-  <url><loc>https://microsystems.services/computer-maintenance.html</loc></url>
-  <url><loc>https://microsystems.services/software-remote-support.html</loc></url>
-  <url><loc>https://microsystems.services/network-assistance.html</loc></url>
-  <url><loc>https://microsystems.services/customer-resources.html</loc></url>
+  <url><loc>https://microsystems.services/privacy</loc></url>
+  <url><loc>https://microsystems.services/terms</loc></url>
+  <url><loc>https://microsystems.services/computer-maintenance</loc></url>
+  <url><loc>https://microsystems.services/software-remote-support</loc></url>
+  <url><loc>https://microsystems.services/network-assistance</loc></url>
+  <url><loc>https://microsystems.services/customer-resources</loc></url>
 </urlset>
