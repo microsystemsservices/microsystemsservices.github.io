@@ -319,6 +319,34 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #00
 .mss-home-nav,.navlinks a.mss-home-nav,.legal-links a.mss-home-nav{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;min-width:110px;padding:10px 17px;border:2px solid #005eb8;border-radius:8px;background:#005eb8;color:#fff!important;font:750 16px/1.4 system-ui,sans-serif;text-decoration:none!important;white-space:nowrap;flex-shrink:0;box-sizing:border-box}.mss-home-nav:hover,.navlinks a.mss-home-nav:hover,.legal-links a.mss-home-nav:hover{background:#004481;border-color:#004481;color:#fff!important}.navlinks a.mss-home-nav:after{display:none}.mss-home-nav svg,.mss-home-float svg{flex-shrink:0}.mss-home-nav:focus-visible,.mss-home-float:focus-visible{outline:3px solid #007f82!important;outline-offset:4px}.site-home-float.mss-home-float{position:fixed;right:20px;bottom:20px;z-index:1001;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 16px;border:2px solid #c7e4ff;border-radius:10px;background:#102b4c;color:white!important;font:750 16px/1.4 system-ui,sans-serif;text-decoration:none;box-shadow:0 5px 20px #08142640;box-sizing:border-box;white-space:nowrap}.site-home-float.mss-home-float:hover{background:#005eb8;color:white!important}.mss-home-return{margin:24px 0 0}.mss-home-float:focus-visible{outline-color:#005eb8!important}footer{padding-bottom:92px!important}@media(max-width:600px){.mss-home-nav,.navlinks a.mss-home-nav,.legal-links a.mss-home-nav{font-size:16px;padding:10px 14px;min-height:48px}.site-home-float.mss-home-float{right:12px;bottom:12px;min-height:48px;padding:10px 13px}.support-widget{bottom:74px!important}}@media(prefers-reduced-motion:reduce){.mss-home-nav,.mss-home-float{transition:none!important}}
 
 @media(max-width:600px){.navlinks{max-width:none;align-items:center}.navlinks>a:not(.mss-home-nav){font-size:14px;padding:10px 2px}}
+
+/* Customer enquiry composer — homepage contact card only */
+.enquiry-card{padding:clamp(24px,3.5vw,40px);min-width:0;background:linear-gradient(150deg,#fff,#f7fbfc);border-radius:18px;color:#102a40}
+.enquiry-card h3{font-size:clamp(24px,2.65vw,32px);line-height:1.2;letter-spacing:-.9px;margin:0 0 12px}
+.enquiry-card .form-kicker{margin-bottom:15px}
+.enquiry-card .form-intro{font-size:14px;line-height:1.75;margin:0 0 26px;color:#52677a}
+.enquiry-card .enquiry-field{margin:0 0 18px}
+.enquiry-card label{display:block;font-size:17px;font-weight:750;line-height:1.4;margin:0 0 7px}
+.enquiry-card input,.enquiry-card select,.enquiry-card textarea{width:100%;max-width:100%;font-size:16px;line-height:1.5;border:1px solid #8ca1aa;background:#fff;border-radius:10px;padding:13px 15px;color:#102a40}
+.enquiry-card input,.enquiry-card select{min-height:54px}
+.enquiry-card textarea{min-height:132px;resize:vertical}
+.enquiry-card textarea::placeholder{color:#65747f;opacity:1}
+.enquiry-card .enquiry-note,.enquiry-card .enquiry-webmail{font-size:15px;line-height:1.65;color:#30495b;margin:0 0 16px;overflow-wrap:anywhere}
+.enquiry-card .enquiry-action{display:flex;align-items:center;justify-content:center;min-height:50px;width:100%;border-radius:10px;font:inherit;font-size:15px;font-weight:800;padding:13px 16px;text-align:center;cursor:pointer;margin:0;transition:background .18s ease,box-shadow .18s ease}
+.enquiry-card .enquiry-open{color:#102a40;background:linear-gradient(100deg,#b0f9ed,#78e0db);border:1px solid #9cece4;box-shadow:0 5px 18px #0e9f9a12}
+.enquiry-card .enquiry-open:disabled{opacity:.65;cursor:not-allowed}
+.enquiry-card .enquiry-open:not(:disabled):hover{color:#102a40;background:#a0f0e8}
+.enquiry-card .enquiry-webmail{margin:15px 0 14px}
+.enquiry-card .enquiry-webmail a,.enquiry-card .privacy a{color:#146078;font-weight:750;text-decoration:underline;text-underline-offset:3px}
+.enquiry-card .enquiry-copy{color:#102a40;background:#edf8fb;border:1px solid #275f77}
+.enquiry-card .enquiry-copy:hover{background:#dceff5}
+.enquiry-card .enquiry-action:focus-visible,.enquiry-card a:focus-visible{outline:3px solid #147d88;outline-offset:3px}
+.enquiry-card .privacy{color:#52677a;font-size:13px;line-height:1.65;margin:18px 0 0}
+.enquiry-card [hidden]{display:none!important}
+.enquiry-card .enquiry-manual{margin-top:14px}
+@media(max-width:680px){.enquiry-card{padding:24px 20px}.enquiry-card h3{font-size:25px}.enquiry-card label{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.enquiry-card .enquiry-action{transition:none}}
+
 </style>
 <script defer src="/analytics-consent.js"></script>
 </head>
@@ -415,7 +443,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #00
       <div class="notice">Please do not include passwords, payment-card numbers, Social Security numbers, or other sensitive personal information in your enquiries.</div>
     </div>
 
-    <div class="form" aria-labelledby="enquiry-title"><div class="form-kicker"><span class="form-kicker-dot"></span> CUSTOMER ENQUIRIES</div><h3 id="enquiry-title">Request a quotation or callback</h3><p class="form-intro">Email your name, preferred contact details and a brief description of your requirements. We will discuss the scope and quotation before you authorize any payment.</p><a class="btn primary" style="display:flex;width:100%;margin:0;color:#062337" href="mailto:paul.bilal3@yahoo.com?subject=Micro%20Systems%20Services%20-%20Service%20Enquiry">Email a service enquiry</a><p style="font-size:14px;line-height:1.8;margin-top:24px">For existing orders, billing, refunds or cancellations, include your order or invoice reference in your email.</p><p class="privacy">This button opens your email application. Your message is not sent until you send it yourself. Please do not include passwords, card numbers or sensitive personal information. Read our <a style="color:#087f7b" href="privacy">Privacy Policy</a>.</p></div>
+    <div class="form enquiry-card" aria-labelledby="enquiry-title">
+      <div class="form-kicker"><span class="form-kicker-dot" aria-hidden="true"></span> CUSTOMER ENQUIRIES</div>
+      <h3 id="enquiry-title">Request a quotation or callback</h3>
+      <p class="form-intro">Tell us what you need help with. There is no charge for an enquiry.</p>
+      <div class="enquiry-field"><label for="enquiry-package">Service package</label><select id="enquiry-package"><option>General enquiry</option><option>Essential</option><option>Professional</option><option>Business</option><option>Custom IT project</option></select></div>
+      <div class="enquiry-field"><label for="enquiry-email">Your email address</label><input id="enquiry-email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com"></div>
+      <div class="enquiry-field"><label for="enquiry-message">How can we help?</label><textarea id="enquiry-message" maxlength="1600" rows="5" aria-describedby="enquiry-safety" placeholder="Describe your computer or software issue briefly."></textarea></div>
+      <p class="enquiry-note" id="enquiry-safety">Leave out passwords, payment details and sensitive personal information.</p>
+      <button class="enquiry-action enquiry-open" type="button" disabled aria-describedby="enquiry-preview-note">Send enquiry</button>
+      <p class="enquiry-webmail" id="enquiry-preview-note"><strong>Design preview only.</strong> Direct email delivery is not active on this preview.</p>
+      <p class="privacy">Your email address and message will be used to respond to your enquiry. For existing orders, refunds or cancellations, include your invoice reference only. We confirm scope and pricing before you authorize any payment. <a href="privacy">Privacy Policy</a>.</p>
+    </div>
   </div>
 </section>
 </main>
