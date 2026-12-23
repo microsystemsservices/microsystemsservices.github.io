@@ -467,7 +467,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #00
       show('We could not confirm that your enquiry was received. Your message is still here. Please try again or contact srvcplat@gmail.com.',true);
     }finally{clearTimeout(timeout);busy=false;Array.from(form.elements).forEach(el=>el.disabled=false);button.textContent='Send enquiry';}
   });
-  document.querySelectorAll('[data-enquiry-package]').forEach(link=>link.addEventListener('click',()=>{const message=document.getElementById('enquiry-message');if(!message.value.trim())message.value='I would like a quotation for the '+link.dataset.enquiryPackage+' package.';}));
+  document.querySelectorAll('[data-enquiry-package]').forEach(link=>link.addEventListener('click',()=>{const message=document.getElementById('enquiry-message');if(!message.value.trim()||/^I would like a quotation for the (Essential|Professional|Business) package\.$/.test(message.value))message.value='I would like a quotation for the '+link.dataset.enquiryPackage+' package.';}));
   button.disabled=false;
 })();
 </script></body>
